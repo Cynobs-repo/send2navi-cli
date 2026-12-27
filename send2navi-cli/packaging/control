@@ -1,0 +1,6 @@
+Package: send2navi-cli
+Version: 0.2.1-6
+Architecture: all
+Maintainer: Simon <simon@localhost>
+Depends: python3 (>= 3.10), python3-dbus, python3-gi, gir1.2-glib-2.0, bluez
+Description: Bluetooth shell client and user daemon for Garmin

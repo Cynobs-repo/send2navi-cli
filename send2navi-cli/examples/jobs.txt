@@ -1,0 +1,7 @@
+# Read-only examples. Local directories must exist for explicit get commands.
+test 0:/GPX/Current.gpx
+md5 0:/GPX/Current.gpx
+get 0:/GPX/Current.gpx ./Current.gpx --fast --resume
+md5 0:/GPX/Current.gpx --file ./Current.gpx
+# Uncomment and adapt the next line only if you intend to upload.
+# put ./MyTrip.gpx 0:/GPX/MyTrip.gpx

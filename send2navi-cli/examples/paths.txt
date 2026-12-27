@@ -1,0 +1,3 @@
+# One full Garmin file path per line. Adjust to your device.
+0:/GPX/Current.gpx
+0:/Garmin/GarminDevice.xml
